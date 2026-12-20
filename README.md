@@ -1,3 +1,3 @@
 # campus-menu
-- tea 2$
+- tea 3$
 - coffee 4$
